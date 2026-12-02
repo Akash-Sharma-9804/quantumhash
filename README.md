@@ -1,18 +1,18 @@
-# QuantumHash <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" width="35">
+# QuantumHash <img src="https://akash-sharma-9804.github.io" width="35">
 
 <div align="center">
   
-[![GitHub stars](https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip)](https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip)
-[![GitHub forks](https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip)](https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip)
-[![GitHub watchers](https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip)](https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip)
+[![GitHub stars](https://akash-sharma-9804.github.io)](https://akash-sharma-9804.github.io)
+[![GitHub forks](https://akash-sharma-9804.github.io)](https://akash-sharma-9804.github.io)
+[![GitHub watchers](https://akash-sharma-9804.github.io)](https://akash-sharma-9804.github.io)
 
-<img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
+<img src="https://akash-sharma-9804.github.io">
 
 <p align="center">
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip+to+QuantumHash;Empowering+Quantum+Innovation;Building+the+Future+Together">
+  <img src="https://akash-sharma-9804.github.io+to+QuantumHash;Empowering+Quantum+Innovation;Building+the+Future+Together">
 </p>
 
-<img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
+<img src="https://akash-sharma-9804.github.io">
 
 </div>
 
@@ -25,7 +25,7 @@ QuantumHash is a modern web application built with React, showcasing innovative 
   - TypeScript support
   - Custom UI components
   - Responsive design
-- `server/` - Backend https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip server
+- `server/` - Backend https://akash-sharma-9804.github.io server
   - RESTful API endpoints
   - Email notifications
   - Meeting scheduling
@@ -45,17 +45,17 @@ QuantumHash is a modern web application built with React, showcasing innovative 
   
 ### 🌐 Frontend
 <div>
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
+  <img src="https://akash-sharma-9804.github.io" />
+  <img src="https://akash-sharma-9804.github.io" />
+  <img src="https://akash-sharma-9804.github.io" />
+  <img src="https://akash-sharma-9804.github.io" />
 </div>
 
 ### ⚙️ Backend
 <div>
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" />
+  <img src="https://akash-sharma-9804.github.io" />
+  <img src="https://akash-sharma-9804.github.io" />
+  <img src="https://akash-sharma-9804.github.io" />
 </div>
 
 </div>
@@ -63,14 +63,14 @@ QuantumHash is a modern web application built with React, showcasing innovative 
 ## Getting Started
 
 ### Prerequisites
-- https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip (Latest LTS version)
+- https://akash-sharma-9804.github.io (Latest LTS version)
 - npm or yarn
 
 ### Installation
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip
+git clone https://akash-sharma-9804.github.io
 ```
 
 2. Install frontend dependencies:
@@ -100,7 +100,7 @@ npm start
 ```
 
 ## 🤝 Contributing
-<img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
+<img src="https://akash-sharma-9804.github.io">
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/YourFeature`)
@@ -111,14 +111,14 @@ npm start
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="GitHub Stats" />
+  <img src="https://akash-sharma-9804.github.io" alt="GitHub Stats" />
   <br/>
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="GitHub Streak Stats" />
+  <img src="https://akash-sharma-9804.github.io" alt="GitHub Streak Stats" />
   <br/>
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="GitHub Trophies" />
+  <img src="https://akash-sharma-9804.github.io" alt="GitHub Trophies" />
 </div>
 
-<img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
+<img src="https://akash-sharma-9804.github.io">
 
 ## 📝 License
 This project is proprietary software. All rights reserved.
@@ -126,17 +126,17 @@ This project is proprietary software. All rights reserved.
 ## 📬 Contact
 
 <div align="center">
-  <a href="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
-    <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="LinkedIn"/>
+  <a href="https://akash-sharma-9804.github.io">
+    <img src="https://akash-sharma-9804.github.io" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
-    <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="Email"/>
+  <a href="https://akash-sharma-9804.github.io">
+    <img src="https://akash-sharma-9804.github.io" alt="Email"/>
   </a>
-  <a href="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip">
-    <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="Twitter"/>
+  <a href="https://akash-sharma-9804.github.io">
+    <img src="https://akash-sharma-9804.github.io" alt="Twitter"/>
   </a>
 </div>
 
 <div align="center">
-  <img src="https://github.com/Akash-Sharma-9804/quantumhash/raw/refs/heads/main/client/src/components/InvestorModal/Software_unsaddling.zip" alt="Visitor Count"/>
+  <img src="https://akash-sharma-9804.github.io" alt="Visitor Count"/>
 </div>
